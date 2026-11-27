@@ -1,0 +1,44 @@
+# depslib dependency file v1.0
+# external path
+1317808384 source:XXX-XXX-XXX (external path)\main.cpp
+	<iostream>
+	<sstream>
+	<string>
+	<limits.h>
+	"wav.h"
+	"patron.h"
+
+1317803875 source:XXX-XXX-XXX (external path)\wav.cpp
+	"wav.h"
+	<stdio.h>
+	<iostream>
+
+1317803877 XXX-XXX-XXX (external path)\wav.h
+	<string>
+
+1317808177 source:XXX-XXX-XXX (external path)\patron.cpp
+	"patron.h"
+	<stdio.h>
+	<stdlib.h>
+	<iostream>
+	<fstream>
+
+1317806286 XXX-XXX-XXX (external path)\patron.h
+	<string>
+
+1319100991 source:XXX-XXX-XXX (external path)\mezclapistas.cpp
+	<iostream>
+	<sstream>
+	<string>
+	<limits.h>
+	"wav.h"
+	"patron.h"
+
+1319101652 source:XXX-XXX-XXX (external path)\mezclaballantines.cpp
+	<iostream>
+	<sstream>
+	<string>
+	<limits.h>
+	"wav.h"
+	"patron.h"
+

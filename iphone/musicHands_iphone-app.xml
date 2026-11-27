@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<application xmlns="http://ns.adobe.com/air/application/2.6">
+    <id>XXX-XXX-XXX (private domain)</id>  <!-- private domain -->
+    <versionNumber>1.0.2</versionNumber>
+    <filename>musicHands_iphone</filename>
+    <description/>
+    
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  <!-- To localize the description, use the following format for the description element.<description><text xml:lang="en">English App description goes here</text><text xml:lang="fr">French App description goes here</text><text xml:lang="ja">Japanese App description goes here</text></description>-->
+    <name>Ballantine's "Saca la música que llevas dentro"</name>
+    
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  <!-- To localize the name, use the following format for the name element.<name><text xml:lang="en">English App name goes here</text><text xml:lang="fr">French App name goes here</text><text xml:lang="ja">Japanese App name goes here</text></name>-->
+    <copyright/>
+    <initialWindow>
+        <content>musicHands_iphone.swf</content>
+        <systemChrome>standard</systemChrome>
+        <transparent>false</transparent>
+        <visible>true</visible>
+        <fullScreen>true</fullScreen>
+        <aspectRatio>portrait</aspectRatio>
+        <renderMode>auto</renderMode>
+        <maximizable>false</maximizable>
+        <minimizable>false</minimizable>
+        <resizable>false</resizable>
+        <autoOrients>false</autoOrients>
+    </initialWindow>
+    <icon>
+        <image29x29>interfaz/iconos_App/ICONO_29x29.png</image29x29>
+        <image57x57>interfaz/iconos_App/ICONO_57x57.png</image57x57>
+        <image114x114>interfaz/iconos_App/ICONO_114x114.png</image114x114>
+        <image512x512>interfaz/iconos_App/ICONO_512x512.png</image512x512>
+        <image48x48>interfaz/iconos_App/ICONO_48x48.png</image48x48>
+        <image72x72>interfaz/iconos_App/ICONO_72x72.png</image72x72>
+    </icon>
+    <customUpdateUI>false</customUpdateUI>
+    <allowBrowserInvocation>false</allowBrowserInvocation>
+    <iPhone>
+        <requestedDisplayResolution>standard</requestedDisplayResolution>
+        <InfoAdditions>
+      
+      <![CDATA[<key>UIDeviceFamily</key><array><string>1</string><string>2</string></array>]]>
+    </InfoAdditions>
+    </iPhone>
+
+
+
+
+
+
+
+
+
+
+
+
+</application>

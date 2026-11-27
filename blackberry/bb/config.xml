@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:rim="http://www.blackberry.com/ns/widgets" version="1.0.3" rim:header="RIM-Widget:rim/widget">
+  <name>Plan Ballantine's</name>
+  <description>Descubre como la palma de tu mano se convierte en musica.</description>
+
+  <license href="http://opensource.org/licenses/alphabetical">
+  </license>
+
+  <action>access_shared</action>
+  <permission>access_shared</permission> 
+  
+  <author rim:copyright="2011 Pernod Ricard Espana S.A.">n/a</author>
+  <feature id="ballantines.musichands" version="1.0.0" />
+  <feature id="blackberry.system" required="true" version="1.0.0.0" />
+  <feature id="blackberry.system.event" version="1.0.0"/>
+  <feature id="blackberry.media.camera" required="true" version="1.0.0.0" />
+  <feature id="blackberry.audio" required="true" version="1.0.0.0" />
+  <feature id="blackberry.audio.Player" required="true" version="1.0.0.0" />
+  <feature id="blackberry.find" required="true" version="1.0.0.0" />
+  <feature id="blackberry.identity" required="true" version="1.0.0.0" />
+  <feature id="blackberry.pim.Address" required="true" version="1.0.0.0" />
+  <feature id="blackberry.pim.Contact" required="true" version="1.0.0.0" />
+  <feature id="blackberry.io.file" required="true" version="1.0.0.0" />
+  <feature id="blackberry.utils" required="true" version="1.0.0.0" />
+  <feature id="blackberry.io.dir" required="true" version="1.0.0.0" />
+  <feature id="blackberry.app" required="true" version="1.0.0.0" />
+  <feature id="blackberry.app.event" required="true" version="1.0.0.0" />
+  
+  <access subdomains="true" uri="file:///store/home" />
+  <access subdomains="true" uri="file:///SDCard" />
+  <access subdomains="true" uri="http://XXX-XXX-XXX" />  <!-- private domain -->
+  <access subdomains="true" uri="*" />
+  
+  <icon rim:hover="false" src="ICONO_57x57.png"/>
+  <icon rim:hover="true" src="ICONO_57x57.png"/>
+  
+  <rim:loadingScreen backgroundColor="#000000"
+                     foregroundImage="resources/loading_foreground.jpg"
+		     onFirstLaunch="true">
+    <rim:transitionEffect type="fadeOut" />
+  </rim:loadingScreen>
+  
+  <content src="local:///pantalla01.html"/>
+  
+</widget>

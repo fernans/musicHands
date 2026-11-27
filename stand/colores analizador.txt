@@ -1,0 +1,33 @@
+Histograma: (puede no dibujarse)
+fondo:    0x000000 (negro)
+barras:   0xFF0000 (rojo)
+media:    0x0000FF (azul)
+desv.tip: 0x00FF00 (verde)
+barras.interior: 0xFFFF00 (amarillo)
+media.interior:  0x0000FF (azul)
+media.exterior:  0x0000FF (azul)
+
+---
+
+(obligado dibujar)
+umbralizacion: (area rellena) 
+fondo: 0x000000 (negro) -obligado-
+area:  0x0000FF (azul) -cualquier color, excepto negro-
+
+(el resto ya no es obligado dibujarlo ... )
+
+contorno pixelado:  0x00FF00 (verde) -cualquier color, excepto negro-
+contorno suavizado: 0xFFFFFF (blanco)
+centro:             0xFF0000 (rojo) -circulo-
+
+curvas:
+giros a derechas:  0xFF0000 (rojo)
+giros agrupados:   0xFF00FF (violeta)
+puntas detectadas: 0xFFFFFF (blanco)
+puntas finales:    0xFFFFFF (blanco)  - doble circulo, el 1er dedo mas grande -
+
+Mano final:
+puntas a centro: 0xFF0000 (rojo)
+huecos a centro: 0xFFFF00 (amarillo)
+base de dedo:    0xFFFF00 (amarillo) -circulo-
+uniendo todo:    0x00FF00 (verde) - form de estrella-

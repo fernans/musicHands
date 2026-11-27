@@ -1,0 +1,34 @@
+# Reference copies and backups (other projects / "Copia de ..." duplicates)
+Copia de stand/
+Copia de */
+Backup_old/
+**/Copia de config.xml
+**/Copia_de_config.xml
+
+# OS / IDE local state
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.log
+**/.metadata/
+**/.settings/
+*.user
+
+# Signing material: binary certificates cannot be redacted in place
+iphone/*.p12
+iphone/*.mobileprovision
+AIR3/android/cubensis.p12
+
+# Compiled outputs with unredactable campaign domains / signatures
+blackberry/package/
+blackberry/package_old/
+blackberry/extensions/.metadata/
+blackberry/extensions/AlertExtension/bin/
+_entregas_/blackberry/
+_entregas_/blackberry.rar
+_entregas_/old/
+
+# Build tool intermediates
+**/obj/Release/
+**/bin/Release/

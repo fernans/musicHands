@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Plan Ballantine's</title>
+<style>@import "app.css";</style>
+<script type="text/javascript">
+	blackberry.system.event.onHardwareKey(blackberry.system.event.KEY_BACK,function() {return false;});
+
+	var estilo=null;
+	var a=null;
+	function seleccionar(id) {
+		deseleccionarTodos();
+		ob=document.getElementById(id);
+		ob.style.backgroundColor="#dce1e4";
+		// ruta de sonido
+		var ruta="";
+		switch (id) {
+			case "opc1": estilo=1;ruta="01_Energy_Beat.mp3";break;
+			case "opc2": estilo=2;ruta="02_Reborn.mp3";break;
+			case "opc3": estilo=3;ruta="03_Underclap.mp3";break;
+			case "opc4": estilo=4;ruta="04_Electromove.mp3";break;
+			case "opc5": estilo=5;ruta="05_Kick_Back.mp3";break;
+			default: ruta="";
+		}
+		// sonar la musica
+		if (a!=null) a.close();	// silenciar anterior
+		a = new blackberry.audio.Player("local:///samples/"+ruta, "audio/mp3");
+		a.play();
+		// activar boton (y guardar selecion)
+		document.getElementById("siguiente").style.visibility="visible";
+	}
+
+	function deseleccionarTodos() {
+		for (n=1;n<6;n++) {
+			document.getElementById("opc"+n).style.backgroundColor="#bcc4cf";
+		}
+	}
+
+	function avanzar() {
+		if (a!=null) a.close();	// silenciar anterior
+		// guardar info
+		ballantines.musichands.estilo=estilo;
+		// saltar a enlace
+		window.location.href="pantalla03.html";
+	}
+</script>
+
+</head>
+
+<body>
+<div class="fondo" style="background-image: url('fondos/interfaz_blackberry_02_selecciona.jpg');"></div>
+
+<a onclick="avanzar();"><div id="siguiente" class="botonSiguiente" style="visibility: hidden;"></div></a>
+
+<div id="opc1" class="botonSeleccion" style="left: 12px; top: 113px;" onclick="seleccionar('opc1');">ENERGY BEAT</div>
+<div id="opc2" class="botonSeleccion" style="left: 12px; top: 169px;" onclick="seleccionar('opc2');">REBORN</div>
+<div id="opc3" class="botonSeleccion" style="left: 12px; top: 223px;" onclick="seleccionar('opc3');">UNDERCLAP</div>
+
+<div id="opc4" class="botonSeleccion" style="left: 244px; top: 113px;" onclick="seleccionar('opc4');">ELECTROMOVE</div>
+<div id="opc5" class="botonSeleccion" style="left: 244px; top: 169px;" onclick="seleccionar('opc5');">KICK BACK</div>
+
+</body>
+</html>

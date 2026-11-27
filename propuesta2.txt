@@ -1,0 +1,90 @@
+"Saca la musica que llevas dentro"
+
+Propuestas base:
+================
+
+Stand:
+scanner, gente pone la mano, se genera musica, se muestra codigo y se sube a la web.
+
+Web: (Flash)
+Leer mano: (webcam), se genera musica, se muestra codigo y se sube a la web.
+Visor de musicas: listado de musicas subidas por la gente, web o stand.
+Editor: libreria de musicas (propias o cualquiera), mezcla de elementos, generar nueva musica, se da codigo y se sube a la web(concurso).
+
+* El proceso se realiza en cliente (no es necesaio prog.servidor)
++ Posible diseñar la interfaz con elementos dinamicos.
+- No visible/usable en todas las plataformas (no todos los moviles)
++ No requiere descargas adicionales (la mayoria ya tienen flash)
+
+Tiempos:
+Stand:             2,5 semanas (3 max)
+Web:Leer mano:     1,5 sem. (2 max)
+Web:Visor:         1   sem. (1 max)
+Web:Compositor:    2,5 sem. (3 max)
+
+
+
+Alternativas:
+=============
+
+Stand: misma opcion base.
+
+Web: HTML Plano (procesos en servidor)
+Visor: en html plano.
+Leer mano: subir archivo/foto, proceso en servidor
+Editor: Acciones simples: agregar/eliminar, reordenar
+
+* Todo el proceso se realiza en servidor (necesario prog.servidor)
+- No podremos usar arrastrar y soltar, y otros efectos de interfaz.
++ Visible/usable en todas las plataformas (incluidos moviles)
++ No requiere descargas adicionales
+
+Tiempos:
+Web:Leer mano:     1,5 sem. (2 max) *req.prog.servidor
+Web:Visor:         1   sem. (1 max)
+Web:Compositor:    3   sem. (4 max) *req.prog.servidor
+
+---
+
+Web: Java Applet (procesos en cliente)
+Visor: en html plano
+Leer mano: posibilidad de usar camara, proceso en cliente
+Editor: arrastrar elementos
+
+* El proceso se realiza en cliente (no es necesario prog.servidor)
++ Posible diseñar la interfaz de forma habitual.
+- No visible/usable en todas las plataformas (no todos los moviles)
+- Requiere descarga adicionla de JavaRuntime
+
+Tiempos:
+Web:Leer mano:    2 sem. (3 max)
+Web:Visor:        1 sem. (1 max)
+Web:Compositor:   3 sem. (4 max)
+
+
+Opciones:
+=========
+
+Version Flash para Web
+* disponibilidad para multiples plataformas (no todas)
+* apariencia y funcionalidad completas
+
+y completar el resto de plataformas con:
+
+Aplicacion Nativa para las plataformas restantes
+(app de iPhone en AppStore) apariencia/funcionalidad completas
+(version reducida J2ME para Blackberry) menor apariencia/func.
+o
+Version Html plano para las plataformas restantes
+(iphone, blackberry, telefonos antiguos)
+aunque con menor apariencia/funcionalidad.
+
+Tiempos:
+App nativa iPhone:
+Leer Mano + Compositor: 4 sem (6 max)
+* tiempos de licencias y aprobacion de apple
+
+App nativa J2ME (blackberry)
+Leer Mano + Compositor: 5 sem (6 max)
+
+

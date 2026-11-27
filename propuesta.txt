@@ -1,0 +1,153 @@
+Propuesta para "Saca la musica que llevas dentro"
+=================================================
+
+Instalación:
+scanner para palma de mano.
+(superficie transparente con iluminación y camara debajo)
+
+Operativa:
+El público situa la mano en el scanner
+se capta la silueta de su palma, se procesa
+y se obtiene una "musica" personalizada.
+
+
+Funcionamiento:
+Al obtener la imagen de la palma de la mano
+se realizan diferentes medidas (características).
+
+En función de estas características, se seleccionan valores
+que serán utilizados para componer la "musica" personalizada.
+
+Cada característica (N) nos indicará una opción (entre varias disponibles M)
+La combinación de cada característica entre sus opciones
+nos darán la variabilidad en la musica resultante (M^N combinaciones)
+
+Se buscarán características que sean diferentes entre personas, pero que puedan
+tener el mismo resultado (o poca variación) para una misma persona.
+
+
+Los valores indicarán "fracciones" de musica que serán combinadas.
+Cada característica fuerza/condiciona un aspecto de la música.
+
+
+Ejemplo:
+
+Se escanea la mano, y se miden las siguientes 3 características:
+- Tamaño de la mano (en relación con la estatura/tamaño de la persona)
+- Delgadez de los dedos (diferencia manos finas o gruesas, mujeres/hombres)
+- Contorno (anguloso, nudillos marcados mas huesudo/delgado/nervioso; o suave,relleno,tranquilo)
+
+Cada característica nos proporciona un valor entre 1 y 5.
+
+Tenemos preparados 3 aspectos de la musica por separado
+(cada uno a ser controlado por el valor de cada característica)
+(para cada aspecto, tenemos por tanto, 5 variaciones)
+
+Base/fondo/estilo: Rock, Clasica, Pop, Disco, Funk.
+Ritmo/Tempo/Melodia: Combinación de notas "leimotiv" a distintos tempos/ritmos.
+Instrumento/Sample: 5 instrumentos posibles a ser los que ejecutarán la melodia seleccionada.
+
+por ejemplo:
+el tamaño de la mano puede indicarnos la base/estilo de la musica
+la delgadez de los dedos seleccionaria la melodia
+y el contorno seleccionaria el instrumento/sample a usar
+
+esto nos daria: 5 valores para cada característica, 3 características = 5*5*5 = 125 variaciones.
+
+
+Amplicaciones:
+
+Se pueden tener mas medidas:
+Separación entre los dedos (abiertos/juntos) aunque esto puede variar para una misma persona.
+Relación entre la longitud de los dedos: (meñique mas/menos largo, comparado con el indice, etc)
+Dedos afilados: Relacion de ancho en la punta, respecto al ancho en la base del dedo.
+
+Podemos tener mas de 5 valores por medida.
+
+Podemos tener mas "aspectos" de la musica, segun aumentamos la cantidad de carácteristicas.
+Por ej: 
+Melodias que usan 2 instrumentos (seleccionando cada instrumento por separado)
+Segunda melodia (acompañamiento / arreglos)
+
+
+Por lo que... la variabilidad entre personas puede llegar a dar
+muchas "musicas" distintas... y siempre dependiendo de las características de la persona.
+(una misma persona, tendrá siempre/casi la misma musica como resultado)
+
+5 valores con 3 características = 5^3 = 5*5*5 = 125 musicas distintas
+5 valores con 4 características = 5^4 = 5*5*5*5 = 625 musicas distintas
+6 valores con 4 características = 6^4 = 6*6*6*6 = 1296 musicas distintas
+10 valores con 3 características = 10^3 = 10*10*10 = 1000 musicas distintas
+10 valores con 5 carácterísticas = 10^5 = 10*10*10*10*10 = 100.000 musicas distintas
+
+
+--------------------------
+
+
+Version web:
+
+Ver "la musica que llevas dentro":
+Exactamente igual a la aplicación de stand.
+(tomando la imagen de mano, con la web del usuario)
+(tratando de hacer filtro/croma por color, similar al tono de la piel)
+
+Esta música se queda guardada (almacenada) en la aplicación
+descompuesta por: base, ritmo(percusion), melodia principal y melodia secundaria.
+
+Si otro usuario (en el mismo PC) muestra su mano
+tenemos otra musica guardada (almacenada) en la aplicación.
+
+
+Para componerlas, pasamos a una pantalla "Editor"
+(siempre podemos eliminar las "musicas" introducidas... o volver a capturar otra mano)
+
+En este editor, se pueden situar (a modo de timeline) las musicas guardadas
+Cada aspecto (base, ritmo, melodia, etc)... queda en una pista independiente.
+Al agregar nuevas musicas/manos, estas se agregan como nuevas pistas.
+
+El usario puede:
+Silencia/eliminar una pista. (para seleccionar que melodias/ritmos/bases quiere mantener)
+Ajusta el volumen general de la pista.
+Desplazar horizontalmente (a lo largo del tiempo), una pista.
+
+La combinación final se guarda en un apartado de "composiciones"
+El usuario puede exportar esta composición (servidor convierte a MP3 y manda por mail)
+o enviarla como candidata al concurso organizado.
+(se pide identificarse por mail, para solo admitir una composición por usuario)
+
+
+---------------------------
+
+
+
+
+Evaluación de costes:
+
+Stand:
+captura de mano, y extracción de características:  1 semana
+seleccion y composición de los elementos de la música: 1 semana
+interfaz (diseño, operativa, opciones, etc): 3 dias
+
+Web:
+Leer mano:
+adaptación de captura de la mano: 1 semana
+seleccion y composición de los elementos de la música: 0 (se reutiliza del stand)
+interfaz (diseño, operativa, opciones, etc): 3 dias (supongo que no será exactamente la misma)
+Composición / Editor:
+Libreria de capturas (en local: 2 dias) (guardandose en servidor: 3 dias + 1 identificación)
+Edición pistas (1 semana)
+Envio a concurso (2 dias)
+Envio por correo/MP3 (2 dias)
+* Será necesaria programación en servidor (PHP/ASP/JSP/etc...)
+* (con base de datos, modulo de correo, y codec a MP3:ver licencias)
+
+
+Resumen:
+Stand:                 2'5 semanas (3 semanas máximo... redondeando)
+Web:Leer mano:         1,5 semanas (2 semanas máximo... redondeando)
+Web:Compositor:        2,5 semanas (3 semanas máximo... estimando complicaciones)
+
+Total TODO: 6,5 semanas
+(segun opciones que se valoren, puede reducirse... pero estimo que 4 semanas como minimo)
+
+

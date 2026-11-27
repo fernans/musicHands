@@ -1,0 +1,18 @@
+<config>
+
+	<general>
+	  <-server url="http://XXX-XXX-XXX/" />  <!-- private domain -->
+	  <server url="http://localhost/ballantimes/" />
+	  <mezclador ballantines="mezclaBallantines.php" pistas="mezclaPistas.php" />
+	</general>
+
+	<estilos>
+	  <estilo titulo="SOULFUL HOUSE" sample="samples/estilo1.mp3" base="bases/estilo1.mp3" prefijo="est1_" />
+	  <estilo titulo="DANCE HOUSE" sample="samples/estilo2.mp3" base="bases/estilo2.mp3" prefijo="est1_" />
+	  <estilo titulo="HOUSE CLUB" sample="samples/estilo3.mp3" base="bases/estilo3.mp3" prefijo="est1_" />
+	  <estilo titulo="DRUM 'N' BASS" sample="samples/estilo4.mp3" base="bases/estilo4.mp3" prefijo="est1_" />
+	  <estilo titulo="ELECTRO" sample="samples/estilo5.mp3" base="bases/estilo5.mp3" prefijo="est1_" />
+	  <estilo titulo="BALLANTINES" sample="samples/ballantimes.mp3" base="bases/ballantimes.mp3" prefijo="est1_" />
+	</estilos>
+
+</config>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Plan Ballantine's</title>
+<style>@import "app.css";</style>
+<script language="javascript">
+	blackberry.system.event.onHardwareKey(blackberry.system.event.KEY_BACK,function() {return false;});
+
+	//var ruta="http://XXX-XXX-XXX/planb/codigo.php?codigo="; // private domain
+	var ruta="http://XXX-XXX-XXX/planb/output/"; // private domain
+	var codigo="B9000000";
+
+	function init() {
+		// leer codigo de ballantines.musichands
+		codigo=ballantines.musichands.codigo;
+		document.getElementById("codigo").innerHTML=codigo;
+		document.getElementById("codigoanchor").href=ruta+codigo+".mp3";
+	}
+
+	function avanzar() {
+		try {
+			blackberry.app.exit();
+		} catch (e) {};
+	}
+
+</script>
+
+</head>
+
+<body onLoad="init();">
+	<div class="fondo" id="fondo" style="background-image: url('fondos/interfaz_blackberry_04_descargate.jpg');"></div>
+	<a id="codigoanchor" target="_blank"><div class="codigo" id="codigo">&lt; ERROR &gt;</div></a>
+	<a href="javascript: avanzar();"><div id="avanzar" class="botonFin"></div></a>
+</body>
+</html>

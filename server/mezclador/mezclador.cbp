@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="mezclador" />
+		<Option pch_mode="2" />
+		<Option compiler="gnu_gcc_compiler" />
+		<Build>
+			<Target title="Release">
+				<Option output="XXX-XXX-XXX (external path)\mezclador" prefix_auto="1" extension_auto="1" />  <!-- external path -->
+				<Option working_dir="XXX-XXX-XXX (external path)\" />  <!-- external path -->
+				<Option object_output="obj\Release" />
+				<Option type="1" />
+				<Option compiler="gnu_gcc_compiler" />
+				<Option parameters="0 e1kixe15 0" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+			<Target title="mezclaPistas">
+				<Option output="XXX-XXX-XXX (external path)\mezclaPistas" prefix_auto="1" extension_auto="1" />  <!-- external path -->
+				<Option working_dir="XXX-XXX-XXX (external path)\" />  <!-- external path -->
+				<Option object_output="obj\Release" />
+				<Option type="1" />
+				<Option compiler="gnu_gcc_compiler" />
+				<Option parameters="B_ 5 3 3 3 3 3 2" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+			<Target title="mezclaBallantines">
+				<Option output="XXX-XXX-XXX (external path)\mezclaBallantines" prefix_auto="1" extension_auto="1" />  <!-- external path -->
+				<Option working_dir="XXX-XXX-XXX (external path)\" />  <!-- external path -->
+				<Option object_output="obj\Release" />
+				<Option type="1" />
+				<Option compiler="gnu_gcc_compiler" />
+				<Option parameters="e297ggqc mail nombre apellidos" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="main.cpp">
+			<Option target="Release" />
+		</Unit>
+		<Unit filename="mezclaBallantines.cpp">
+			<Option target="Release" />
+			<Option target="mezclaBallantines" />
+		</Unit>
+		<Unit filename="mezclaPistas.cpp">
+			<Option target="Release" />
+			<Option target="mezclaPistas" />
+		</Unit>
+		<Unit filename="patron.cpp" />
+		<Unit filename="patron.h" />
+		<Unit filename="wav.cpp" />
+		<Unit filename="wav.h" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

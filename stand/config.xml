@@ -1,0 +1,19 @@
+<config>
+
+	<general>
+	  <modo completo="false" />
+	  <server url="http://XXX-XXX-XXX/" />  <!-- private domain -->
+	  <-server url="http://localhost/ballantines/" />
+	  <mezclador ballantines="mezclaBallantines.php" pistas="mezclaPistas.php" salida="output/" />
+	</general>
+
+	<estilos>
+	  <estilo titulo="ENERGY BEAT" sample="samples/01_Energy_Beat.mp3" />
+	  <estilo titulo="REBORN" sample="samples/02_Reborn.mp3" />
+	  <estilo titulo="UNDERCLAP" sample="samples/03_Underclap.mp3" />
+	  <estilo titulo="ELECTROMOVE" sample="samples/04_Electromove.mp3" />
+	  <estilo titulo="KICK BACK" sample="samples/05_Kick_Back.mp3" />
+	  <estilo titulo="BALLANTINES" sample="samples/ballantines.mp3" />
+	</estilos>
+
+</config>

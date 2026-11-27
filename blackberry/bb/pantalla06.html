@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Plan Ballantine's</title>
+<style>@import "app.css";</style>
+<script language="javascript">
+
+	var ruta="http://XXX-XXX-XXX/planb/output/B9000000.mp3"; // private domain
+
+	function init() {
+		// leer ruta de ballantines.musichands
+
+		// mostrar foto
+		var foto="mano_muestra.jpg";
+		try {
+			foto=ballantines.musichands.foto;
+		} catch (e) {};
+		document.getElementById("fotoimg").src=foto;
+	}
+
+	function play() {
+		alert("play");
+		document.getElementById("avanzar").style.visibility="visible";
+		try {
+			document.getElementById("player").data="http://XXX-XXX-XXX/planb/output/B9000000.mp3"; // private domain
+		} catch (e) {alert(e);};
+	}
+
+	function avanzar() {
+		window.location.href="pantalla07.html";
+	}
+
+</script>
+
+</head>
+
+<body onLoad="init();">
+	<div class="fondo" id="fondo" style="background-image: url('fondos/interfaz_blackberry_04_escucha.jpg');"></div>
+	<div class="fotoMano" style="top:100; left:20;" ><img class="fotoMano" id="fotoimg" /></div>
+	<a href="javascript: play();"><div id="play" class="botonPlay" style="top:100px; left:150px;"></div></a>
+	<a href="javascript: avanzar();"><div id="avanzar" class="botonSiguiente" style="visibility:hidden;"></div></a>
+	<object id="player" style="position: absolute; top: 120; left: 20; height: 120px; width: 250px;" controller="true"></object>
+</body>
+</html>

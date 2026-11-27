@@ -1,0 +1,85 @@
+
+html,body {
+	height: 100%;
+	width: 100%;
+	background-color: #001a3d;
+}
+
+.fondo {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	width: 480px;
+	height: 320px;
+	background-repeat: no-repeat;
+}
+
+.botonSiguiente {
+	position: absolute; 
+	left: 375px; 
+	top: 255px;
+	height: 95px;
+	width: 95px;
+	background-image: url('Botones_95x95/NEXT.png');
+}
+
+.botonVolver {
+	position: absolute; 
+	left: 375px; 
+	top: 255px;
+	height: 95px;
+	width: 95px;
+	background-image: url('Botones_95x95/REDO.png');
+}
+
+.botonStart {
+	position: absolute; 
+	left: 375px;
+	top: 255px;
+	height: 95px;
+	width: 95px;
+	background-image: url('Botones_95x95/START.png');
+}
+
+.botonFin {
+	position: absolute;
+	left: 375px;
+	top: 255px;
+	height: 95px;
+	width: 95px;
+	background-image: url('Botones_95x95/END.png');
+}
+
+.botonPlay {
+	position: absolute;
+	height: 95px;
+	width: 95px;
+	background-image: url('Botones_95x95/PLAY.png');
+}
+
+.botonSeleccion {
+	position: absolute;
+	width: 221px; 
+	height: 42px;
+	background-color: #bcc4cf; 
+	line-height: 42px;
+	text-align: center;
+}
+
+.botonSeleccionado {
+	background-color: #dce1e4;
+}
+
+.codigo {
+	position: absolute;
+	top: 160px;
+	left: 260px;
+	font-size:200%;
+}
+
+.fotoMano {
+	position: absolute;
+	width: 114px;
+	height: 96px;
+}
+ 

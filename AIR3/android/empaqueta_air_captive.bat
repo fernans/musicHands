@@ -1,0 +1,1 @@
+..\bin\adt -package -target apk-captive-runtime -storetype pkcs12 -keystore cubensis.p12 BallantinesAndroid.apk ballantines_android-app.xml musicHands_android.swf iconos_App config.xml samples

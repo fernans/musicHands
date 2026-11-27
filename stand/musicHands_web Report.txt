@@ -1,0 +1,105 @@
+﻿musicHands_web.swf Informe de película
+---------------------------------------
+
+Fotograma #    Bytes de fotograma    Bytes totales    Escena
+-----------    ------------------    -------------    ------
+          1                214179           214179    Escena 1 (Fotograma de exportación para clases de AS 3.0)
+          2                 69206           283385    
+          3                 98962           382347    
+          4                 69502           451849    
+          5                 96396           548245    
+          6                339679           887924    
+          7                 71801           959725    
+          8               2282334          3242059    
+          9                   192          3242251    
+         10                118664          3360915    
+         11                   247          3361162    
+         12                  1633          3362795    
+         13                 98245          3461040    
+
+Escena      Bytes de forma    Bytes de texto    Bytes de ActionScript
+--------    --------------    --------------    ---------------------
+Escena 1                 0              1811                    31793
+
+Símbolo                         Bytes de forma    Bytes de texto    Bytes de ActionScript
+----------------------------    --------------    --------------    ---------------------
+alertaGenerando                              0                 0                        0
+Animar 1                                     0                 0                        0
+Animar 2                                     0                 0                        0
+barraProgreso                                0                 0                        0
+barraProgresoFin                            57                 0                        0
+bBallantines                                 0                 0                        0
+bCargando                                    0               176                        0
+bMano                                        0                 0                        0
+botonCaptura                                 0                 0                        0
+botonEstilo                                  0                36                        0
+botonFin                                     0                 0                        0
+botonRepetir                                 0                 0                        0
+botonSiguiente                               0                 0                        0
+botonStart                                   0                 0                        0
+bPlay                                        0                 0                        0
+bRec                                         0                 0                        0
+bStop                                        0                 0                        0
+dummy                                       54                 0                        0
+mano_muestra                                 0                 0                        0
+siluetaMano                                  0                 0                        0
+Video_Reproducir                             0                 0                        0
+Video_Reproducir_Ballantines                 0                 0                        0
+Video_Scanner                                0                 0                        0
+
+Nombre de fuente    Bytes         Caracteres
+----------------    ----------    ----------
+ArialMT                     27    
+BebasNeue                69297     !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¥¦§¨©ª«¬­®¯°±²³´¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎďĐđĒēĔĕĖėĘęĚěĜĝĞğĠġĢģĤĥĦħĨĩĪīĬĭĮįİıĲĳĴĵĶķĸĹĺĻļĽľĿŀŁłŃńŅņŇňŉŌōŎŏŐőŒœŔŕŖŗŘřŚśŜŝŞşŠšŢţŤťŦŧŨũŪūŬŭŮůŰűŲųŴŵŶŷŸŹźŻżŽžǼǽǾǿȘșȚțȷˆˇˉ˘˙˚˛˜˝ḂḃḊḋḞḟṀṁṖṗṠṡṪṫẀẁẂẃẄẅỲỳ‒–—‘’‚“”„†‡•…‰‹›⁄⁴€℗™∕∞
+
+Bytes de ActionScript    Ubicación
+---------------------    ---------
+                31793    Escena 1:Fotograma 1
+
+Mapa de bits                           Comprimido    Original      Compresión
+-----------------------------------    ----------    ----------    ----------
+mano_muestra.jpg                            16602       1228800    Calidad JPEG=75
+01_pantalla_incio.jpg                       81188       3145728    Calidad JPEG=70
+start.png                                    4808         70756    Calidad JPEG=70
+start_onclick.png                            5020         70756    Calidad JPEG=70
+loading.png                                  4320         70756    Calidad JPEG=70
+pantalla_para_video_carlos_jean.jpg         59287       3145728    Calidad JPEG=70
+next.png                                     4674         70756    Calidad JPEG=70
+next_on_click.png                            4961         70756    Calidad JPEG=70
+01_5_que_hacer_incio.jpg                    73104       3145728    Calidad JPEG=70
+boton_base_ballantines.png                   6620        153664    Calidad JPEG=70
+boton_base_ballantines_on_click.png          7171        153664    Calidad JPEG=70
+boton_handscan.png                           5362        153664    Calidad JPEG=70
+boton_handscan_on_click.png                  6296        153664    Calidad JPEG=70
+02_selecciona_estilo.jpg                    67796       3145728    Calidad JPEG=70
+Boton_seleccion.png                           608        101736    Calidad JPEG=70
+Boton.png                                     592        101736    Calidad JPEG=70
+03_grabar_Sample.jpg                        74928       3145728    Calidad JPEG=70
+REC.png                                      3368         39600    Calidad JPEG=70
+REC_pressed.png                              3379         39600    Calidad JPEG=70
+STOP.png                                     3118         39600    Calidad JPEG=70
+STOP_pressed.png                             3135         39600    Calidad JPEG=70
+PLAY.png                                     3221         39600    Calidad JPEG=70
+PLAY_pressed.png                             3235         39600    Calidad JPEG=70
+Barra_progreso.jpg                           1200        149280    Calidad JPEG=70
+04_escanea_mano.jpg                         71306       3145728    Calidad JPEG=70
+silueta_mano.png                            20087        544004    Calidad JPEG=70
+foto.png                                     3623         39600    Calidad JPEG=70
+foto_on_click.png                            3717         39600    Calidad JPEG=70
+repetir.png                                  3978         39600    Calidad JPEG=70
+repetir_onclick.png                          4122         39600    Calidad JPEG=70
+04_5_generando.jpg                          71456       3145728    Calidad JPEG=70
+05_escucha_tu_musica.jpg                    65401       3145728    Calidad JPEG=70
+06_introduce_tus_datos.jpg                 117800       3145728    Calidad JPEG=70
+07_apunta_codigo.jpg                        87444       3145728    Calidad JPEG=70
+end.png                                      5040         70756    Calidad JPEG=70
+end_onclick.png                              5306         70756    Calidad JPEG=70
+
+Vídeo                     Comprimido
+----------------------    ----------
+Reproduccion_Audio.flv       2202892
+Scanner_Mano.flv              229371
+
+
+
+

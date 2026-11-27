@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Plan Ballantine's</title>
+<style>@import "app.css";</style>
+<script language="javascript">
+	blackberry.system.event.onHardwareKey(blackberry.system.event.KEY_BACK,function() {return false;});
+
+	function avanzar() {
+		takeFoto();
+	}
+
+	function takeFoto() {
+	    blackberry.media.camera.takePicture(successCB);
+	}
+
+	function successCB(filePath) {
+		// guardar info
+		ballantines.musichands.foto="file://"+filePath;
+		// saltar a enlace
+		window.location.href="pantalla04.html";
+	}
+
+</script>
+
+</head>
+
+<body>
+<div class="fondo" style="background-image: url('fondos/interfaz_blackberry_03_fotografia.jpg');"></div>
+
+<a href="javascript: avanzar();"><div id="siguiente" class="botonSiguiente"></div></a>
+
+</body>
+</html>

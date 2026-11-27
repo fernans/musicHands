@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Plan Ballantine's</title>
+<style>@import "app.css";</style>
+<script language="javascript">
+
+	function init() {
+		var foto="mano_muestra.jpg";
+		try {
+			foto=ballantines.musichands.foto;
+		} catch (e) {};
+
+		var ok="false";
+		try {
+			//alert("analizando...");
+			ok=ballantines.musichands.analizar();
+			//alert("resultado: "+ok);
+		} catch (e) {};
+
+		// continuar
+		if (ok==true) {
+		// mostrar foto
+			//document.getElementById("fotoimg").src=foto;
+			//document.getElementById("fotoimg").style.visibility="visible";
+			document.getElementById("valida").style.visibility="visible";
+			document.getElementById("avanzar").style.visibility="visible";
+		} else {
+			document.getElementById("error").style.visibility="visible";
+			document.getElementById("volver").style.visibility="visible";
+		}
+		
+	}
+
+	function avanzar() {
+		window.location.href="pantalla05.html";
+	}
+
+	function volver() {
+		window.location.href="pantalla03.html";
+	}
+
+
+</script>
+
+</head>
+
+<body onload="init();">
+<div class="fondo" id="fondo" style="background-image: url('fondos/interfaz_blackberry_Analizando_Imagen.jpg');"></div>
+
+<div class="fondo" id="error" style="background-image: url('fondos/interfaz_blackberry_04_mano_no_detectada.jpg'); visibility:hidden;"></div>
+<a href="javascript: volver();"><div id="volver" class="botonVolver" style="visibility:hidden;"></div></a>
+
+<div class="fondo" id="valida" style="background-image: url('fondos/interfaz_blackberry_imagen_detectada.jpg'); visibility:hidden;"></div>
+<div class="fotoMano" style="top:100; left:20;" ><img class="fotoMano" id="fotoimg" style="visibility:hidden;" /></div>
+<a href="javascript: avanzar();"><div id="avanzar" class="botonSiguiente" style="visibility:hidden;"></div></a>
+
+</body>
+</html>

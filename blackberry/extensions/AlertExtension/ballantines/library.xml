@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+	<extension>
+		<entryClass>ballantines.ballantinesExtension</entryClass>
+	</extension>
+	<features>
+		<feature id="ballantines.musichands" version="1.0.0" ></feature>
+	</features>
+</library>
